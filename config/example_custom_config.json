@@ -1,0 +1,17 @@
+{
+  "preprocessing": {
+    "image_size": 128,
+    "denoise": true,
+    "denoise_h": 5,
+    "contrast": true,
+    "clip_limit": 1.5,
+    "normalization": "zscore"
+  },
+  "segmentation_model": "models/segmentation_unet.pt",
+  "classification_model": "models/classification_cnn.pt",
+  "segmentation_threshold": 0.6,
+  "overlay_alpha": 0.35,
+  "max_upload_bytes": 10485760,
+  "min_dimension": 64,
+  "max_dimension": 4096
+}

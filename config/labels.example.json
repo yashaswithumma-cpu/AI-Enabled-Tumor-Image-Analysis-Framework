@@ -1,0 +1,7 @@
+{
+  "class_names": ["class_0", "class_1"],
+  "descriptions": {
+    "class_0": "Replace with the exact label used by your research dataset",
+    "class_1": "Replace with the exact label used by your research dataset"
+  }
+}
